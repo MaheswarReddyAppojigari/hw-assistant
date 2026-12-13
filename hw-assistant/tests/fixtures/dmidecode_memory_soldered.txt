@@ -1,0 +1,39 @@
+# dmidecode 3.5
+Getting SMBIOS data from sysfs.
+SMBIOS 3.4.0 present.
+
+Handle 0x0005, DMI type 16, 23 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: System Memory
+	Error Correction Type: None
+	Maximum Capacity: 16 GB
+	Error Information Handle: Not Provided
+	Number Of Devices: 2
+
+Handle 0x0006, DMI type 17, 92 bytes
+Memory Device
+	Array Handle: 0x0005
+	Size: 8 GB
+	Form Factor: Row Of Chips
+	Locator: Controller0-ChannelA
+	Bank Locator: BANK 0
+	Type: LPDDR4
+	Speed: 4267 MT/s
+	Manufacturer: Micron
+	Part Number: MT53E1G32D2NP-046
+	Configured Memory Speed: 4267 MT/s
+
+Handle 0x0007, DMI type 17, 92 bytes
+Memory Device
+	Array Handle: 0x0005
+	Size: 8 GB
+	Form Factor: Row Of Chips
+	Locator: Controller1-ChannelA
+	Bank Locator: BANK 0
+	Type: LPDDR4
+	Speed: 4267 MT/s
+	Manufacturer: Micron
+	Part Number: MT53E1G32D2NP-046
+	Configured Memory Speed: 4267 MT/s
+

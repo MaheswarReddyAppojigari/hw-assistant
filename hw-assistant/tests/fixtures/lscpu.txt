@@ -1,0 +1,20 @@
+Architecture:                       x86_64
+CPU op-mode(s):                     32-bit, 64-bit
+Address sizes:                      39 bits physical, 48 bits virtual
+Byte Order:                         Little Endian
+CPU(s):                             8
+On-line CPU(s) list:                0-7
+Vendor ID:                          GenuineIntel
+Model name:                         11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+CPU family:                         6
+Model:                              140
+Thread(s) per core:                 2
+Core(s) per socket:                 4
+Socket(s):                          1
+Stepping:                           1
+CPU max MHz:                        4200.0000
+CPU min MHz:                        400.0000
+Virtualization:                     VT-x
+L1d cache:                          192 KiB (4 instances)
+L2 cache:                           5 MiB (4 instances)
+L3 cache:                           8 MiB (1 instance)

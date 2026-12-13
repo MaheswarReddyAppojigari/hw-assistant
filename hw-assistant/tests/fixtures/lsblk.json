@@ -1,0 +1,7 @@
+{
+   "blockdevices": [
+      {"name": "nvme0n1", "size": 512110190592, "type": "disk", "rota": false, "tran": "nvme", "model": "SAMSUNG MZVL2512HCJQ-00B00", "rm": false},
+      {"name": "sda", "size": 1000204886016, "type": "disk", "rota": true, "tran": "sata", "model": "ST1000LM035-1RK172", "rm": false},
+      {"name": "zram0", "size": 8589934592, "type": "disk", "rota": false, "tran": null, "model": null, "rm": false}
+   ]
+}

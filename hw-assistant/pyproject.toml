@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hw-assistant"
+version = "0.1.0"
+description = "Local, read-only Q&A assistant for your Linux laptop's hardware (tool-calling, Ollama)"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12",
+    "ollama>=0.5.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hw-assistant = "hwassist.cli:app"
+
+[tool.setuptools]
+packages = ["hwassist"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
